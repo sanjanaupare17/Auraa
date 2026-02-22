@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura Store - Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h1>Aura Store</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart 🛒 <span id="cart-count">0</span></a>
+    </nav>
+</header>
+
+<section class="shop-container">
+<h2>Our Products</h2>
+
+<div class="product-grid">
+
+<!-- BEAUTY -->
+<div class="product-card">
+<img src="https://juicychemistry.com/cdn/shop/files/8_FrontImage_e4dcfcdb-21eb-4aeb-8a46-1b6f4419c042.jpg?v=1761027295">
+<h3>Vitamin C Serum</h3>
+<p class="price">₹499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2-99WU50to9uIi-TX04Hojw7G9n4wCAq5BA&s">
+<h3>Matte Lipstick</h3>
+<p class="price">₹299</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://aqualogica.in/cdn/shop/files/1_3fb16485-9c07-4182-9f46-f4650b1cf1ba.jpg?v=1736425943">
+<h3>Hydrating Moisturizer</h3>
+<p class="price">₹399</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfRVTtR3n846Gj9kszVM0X0G850xjOB85Dmw&s">
+<h3>Luxury Perfume</h3>
+<p class="price">₹899</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://marscosmetics.in/cdn/shop/files/WEBSITEcopy.jpg2_3_822b06c9-6afb-43fb-9571-69f27d13241d.jpg?v=1770628693&width=2000">
+<h3>Foundation Cream</h3>
+<p class="price">₹599</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs-TR5UdG6pjSBDainKuIJbxnmYir1JPubPg&s">
+<h3>Makeup Kit</h3>
+<p class="price">₹1299</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://media.allure.com/photos/659c52c2e7fa0aa260fe094a/master/pass/best_body_lotions_002.jpg">
+<h3>Body Lotion</h3>
+<p class="price">₹349</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRij6lf4kZyPKpnesVL89lOARUe2XIVED8yHw&s">
+<h3>Hair Dryer</h3>
+<p class="price">₹1499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMOeqWy4ukivgeOTj_mSgFXw9H7g1hFXAThg&s">
+<h3>Sunscreen SPF50</h3>
+<p class="price">₹399</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://www.simpleskincare.in/cdn/shop/files/1000x1000_Replenishingcreamcleanser_Supplementary_Amazon_01_ea1de843-157e-405b-92fc-92386f76f40a_1000x1000.jpg?v=1769576345">
+<h3>Face Cleanser</h3>
+<p class="price">₹299</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<!-- CLOTHING -->
+<div class="product-card">
+<img src="https://m.media-amazon.com/images/I/61RpEPfRzOL._AC_UY1100_.jpg">
+<h3>Classic T-Shirt</h3>
+<p class="price">₹699</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://i.pinimg.com/736x/a9/f7/9b/a9f79bbd39116ed8f399981bb694c0cc.jpg">
+<h3>Oversized Hoodie</h3>
+<p class="price">₹1299</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://d1pdzcnm6xgxlz.cloudfront.net/bottoms/8905875194347-9.jpg">
+<h3>Blue Jeans</h3>
+<p class="price">₹1499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://cdn.mos.cms.futurecdn.net/whowhatwear/posts/300582/summer-dress-outfits-300582-1688996455181-main.jpg">
+<h3>Summer Dress</h3>
+<p class="price">₹1199</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://cdn.shopify.com/s/files/1/0558/6573/7385/files/white-t-shirt-with-oversized-leather-jacket-LJM.jpg?v=1708941983">
+<h3>Leather Jacket</h3>
+<p class="price">₹2499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://hips.hearstapps.com/hmg-prod/images/on-lightspray-cutting-0130-673d03f19a52b.jpg?crop=0.670xw:1.00xh;0.134xw,0&resize=640:*">
+<h3>Running Sneakers</h3>
+<p class="price">₹1999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://i.pinimg.com/236x/7e/cc/04/7ecc04d73069618e4b2249f05c67c820.jpg">
+<h3>Stylish Heels</h3>
+<p class="price">₹1499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHQ_er4U8EYz--krLMUWda8WZGXHaBtbrihQ&s">
+<h3>Trendy Handbag</h3>
+<p class="price">₹899</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/32cc0bad-3da3-48a9-aacb-c4f8fecba307.__CR0,216,4500,2784_PT0_SX970_V1___.jpeg">
+<h3>Luxury Watch</h3>
+<p class="price">₹2999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://m.media-amazon.com/images/I/712jsp+dSDL._AC_UY1100_.jpg">
+<h3>Gold Necklace</h3>
+<p class="price">₹1999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Aura Store. Made with love 💖</p>
+</footer>
+
+<script>
+let cart = 0;
+function addToCart(){
+cart++;
+document.getElementById("cart-count").innerText = cart;
+alert("Item added to cart!");
+}
+</script>
+
+</body>
+</html>

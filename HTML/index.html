@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aura Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Aura</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart 🛒</a>
+
+  </nav>
+</header>
+
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+<h1>Beauty Meets Elegance</h1>
+<p>Minimal beauty & aesthetic fashion</p>
+<button onclick="goShop()">Shop Now</button>
+</div>
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=60">
+
+</section>
+
+
+
+<section class="categories" id="categories">
+
+<h2>Shop by Category</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+<img src="https://product-images-cdn.liketoknow.it/tWDYoGoO7e2X0f116QHCxAOV0w59j2y00S1n9bTVNWvSPLVaMWlkwtiEnpTYGst2wstWiD0oZJRWLmGiAGka7SLnhgHKB3VNfHOLXKcZtJM44jD1doD1qYzNVn5rAmtH9myv6WBrZs3ifM5_XOK1wz1B7BhhUcs7Ha8Q8xCrAmnQSrYjNMl4bIcVS4c-">
+<p>Makeup</p>
+</div>
+
+<div class="category-card">
+<img src="https://images.squarespace-cdn.com/content/v1/58bf07e53e00be1c14b92ed2/1592181431321-1RM9VM0WCKII1WIQ3UQ8/Screen%2BShot%2B2020-06-14%2Bat%2B8.30.47%2BPM.jpg">
+<p>Skincare</p>
+</div>
+
+<div class="category-card">
+<img src="https://blog.thejacketmaker.com/wp-content/uploads/2022/05/What-is-Soft-Girl-Aesthetic-Here-Are-the-Top-Soft-Girl-Outfits.jpg">
+<p>Dresses</p>
+</div>
+
+<div class="category-card">
+<img src="https://i.pinimg.com/736x/12/7c/35/127c35b3683c8ced48cdddb45d646f7d.jpg">
+<p>Accessories</p>
+</div>
+
+</div>
+</section>
+
+
+
+<h2 class="section-title">Beauty Products</h2>
+
+<section class="products" id="beauty">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwqxYNp_B7kOSppOQT3gtAmkoKoRHW0VAfgw&s">
+<h3>Velvet Lipstick</h3>
+<p>₹899</p>
+<button onclick="addCart('Velvet Lipstick')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61MJmijIulL._AC_UF1000,1000_QL80_.jpg">
+<h3>Glow Serum</h3>
+<p>₹1499</p>
+<button onclick="addCart('Glow Serum')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrMkWltZNhjHflTLNpToRVGftWPntWVI0axQ&s">
+<h3>Cleanser</h3>
+<p>₹699</p>
+<button onclick="addCart('Cleanser')">Add to Cart</button>
+</div>
+
+</section>
+
+
+
+<h2 class="section-title">Clothing Collection</h2>
+
+<section class="products" id="clothing">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAdp3dwxytTXclvpkWtLEY7GUh6oQYghZRtw&s">
+<h3>Summer Dress</h3>
+<p>₹2499</p>
+<button onclick="addCart('Summer Dress')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=60">
+<h3>Elegant Top</h3>
+<p>₹1299</p>
+<button onclick="addCart('Elegant Top')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/236x/b2/4f/1a/b24f1ac4fb11e5df0f2149d4e31d0261.jpg">
+<h3>Handbag</h3>
+<p>₹1999</p>
+<button onclick="addCart('Handbag')">Add to Cart</button>
+</div>
+
+</section>
+
+
+
+<footer id="contact">
+© 2026 Aura Store | Contact: aurastore@email.com
+</footer>
+
+
+
+<script>
+
+function goShop(){
+document.getElementById("categories").scrollIntoView({behavior:"smooth"});
+}
+
+function addCart(item){
+alert(item + " added to cart 🛍️");
+}
+
+</script>
+
+</body>
+</html>
